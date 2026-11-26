@@ -1,0 +1,163 @@
+#deck column:1
+TargetDeck	ID	Civilization	Unit	Action	Native	Romanization	Translation	Audio	Image
+Age of Empires II::00_Starting_Deck	Start_Britons_Select_1	Britons	Villager (Female)	Select 1	Yea?		Yes?	[sound:Britons_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Britons_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Byzantines_Select_1	Byzantines	Villager (Female)	Select 1	Ain?		place sense of surprise	[sound:Byzantines_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Byzantines_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Celts_Select_1	Celts	Villager (Female)	Select 1	Crét?		What/Why?	[sound:Celts_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Celts_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Chinese_Select_1	Chinese	Villager (Female)	Select 1	什么?/什麼? (Shénme?)	Shénme?	What?	[sound:Chinese_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Chinese_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Franks_Select_1	Franks	Villager (Female)	Select 1	Oé?		Yes?	[sound:Franks_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Franks_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Goths_Select_1	Goths	Villager (Female)	Select 1	Jâ?		Yes?	[sound:Goths_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Goths_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Japanese_Select_1	Japanese	Military	Select 1	はっ! (Ha!)	Ha!	Yes!	[sound:Japanese_Soldier_Select_1_AoE2.ogg]	"<img src=""Japanese_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Mongols_Select_1	Mongols	Villager (Female)	Select 1	Тийм үү? / ᠲᠡᠶᠢᠮᠦ ᠦᠦ? (Тiim üü?)	Тiim üü?	Yes?	[sound:Mongols_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Mongols_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Persians_Select_1	Persians	Villager (Female)	Select 1	آری؟ (Āri?)	Āri?	"Affirmative? (Intended to be ""Yes?"")"	[sound:Persians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Persians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Saracens_Select_1	Saracens	Villager (Female)	Select 1	نعم؟ (Na'am?)	Na'am?	Yes?	[sound:Saracens_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Saracens_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Teutons_Select_1	Teutons	Villager (Female)	Select 1	Jâ?		Yes?	[sound:Teutons_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Teutons_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Turks_Select_1	Turks	Villager (Female)	Select 1	أوت؟ (Evet?)	Evet?	Yes?	[sound:Turks_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Turks_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Vikings_Select_1	Vikings	Villager (Female)	Select 1	Já?		Yes?	[sound:Vikings_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Vikings_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Aztecs_Select_1	Aztecs	Villager (Female)	Select 1	Oc?		Yes?	[sound:Aztecs_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Aztecs_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Huns_Select_1	Huns	Villager (Female)	Select 1	Тийм үү? / ᠲᠡᠶᠢᠮᠦ ᠦᠦ? (Тiim üü?)	Тiim üü?	Yes?	[sound:Huns_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Huns_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Koreans_Select_1	Koreans	Villager (Female)	Select 1	예? (Ye?)	Ye?	Yes?	[sound:Koreans_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Koreans_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Mayans_Select_1	Mayans	Villager[] (Female)	Select 1	Ašike		Yes	[sound:Mayans_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Mayans_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Spanish_Select_1	Spanish	Villager (Female)	Select 1	¿Sí?		Yes?	[sound:Spanish_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Spanish_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Incas_Select_1	Incas	Villager (Female)	Select 1	Ari?		Yes?	[sound:Incas_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Incas_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Italians_Select_1	Italians	Villager (Female)	Select 1	Ain?		Yes?	[sound:Italians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Italians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Magyars_Select_1	Magyars	Villager (Female)	Select 1	Jó napot!		Good day/afternoon	[sound:Magyars_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Magyars_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Slavs_Select_1	Slavs	Villager. (Female)	Select 1	Да? (Da?)	Da?	Yes?	[sound:Slavs_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Slavs_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Berbers_Select_1	Berbers	Villager (Female)	Select 1	Eih?		Yes?	[sound:Berbers_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Berbers_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Ethiopians_Select_1	Ethiopians	Villager (Female)	Select 1	አዎ? (Āwo?)	Āwo?	Yes?	[sound:Ethiopians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Ethiopians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Malians_Select_1	Malians	VillagerandGbeto (Female)	Select 1	Iwɔ?		Yes?	[sound:Malians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Malians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Portuguese_Select_1	Portuguese	Villager (Female)	Select 1	Sim?		Yes?	[sound:Portuguese_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Portuguese_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Burmese_Select_1	Burmese	Villager (Female)	Select 1	ဟုတ်ကဲ့ (Hou'ke?)	Hou'ke?	Yes?	[sound:Burmese_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Burmese_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Khmer_Select_1	Khmer	Military	Select 1	បាទ? (Bat?)	Bat?	Yes?	[sound:Khmer_Soldier_Select_1_AoE2.ogg]	"<img src=""Khmer_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Malay_Select_1	Malay	Villager (Female)	Select 1	Iya?		Yes?	[sound:Malay_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Malay_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Vietnamese_Select_1	Vietnamese	Military	Select 1	固小人 (Có tiểu nhân)	Có tiểu nhân	I am here	[sound:Vietnamese_Soldier_Select_1_AoE2.ogg]	"<img src=""Vietnamese_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Bulgarians_Select_1	Bulgarians	Villager (Female)	Select 1	ⰴⰰ?/Да? (Da?)	Da?	Yes?	[sound:Bulgarians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Bulgarians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Cumans_Select_1	Cumans	Villager (Female)	Select 1	Evet?		Yes?	[sound:Cumans_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Cumans_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Lithuanians_Select_1	Lithuanians	Villager (Female)	Select 1	Klausau		I'm listening	[sound:Lithuanians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Lithuanians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Tatars_Select_1	Tatars	Military	Select 1	حاضر (Ḥāżir)	Ḥāżir	Ready	[sound:Tatars_Soldier_Select_1_AoE2.ogg]	"<img src=""Tatars_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Burgundians_Select_1	Burgundians	Villager (Female)	Select 1	Sì		Yes	[sound:Burgundians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Burgundians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Sicilians_Select_1	Sicilians	Villager (Female)	Select 1	Sè, sè		Yes, Yes	[sound:Sicilians_Villager_Female_Select_4_AoE2.ogg]	"<img src=""Sicilians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Bohemians_Select_1	Bohemians	Villager (Female)	Select 1	Ano?		Yes?	[sound:Bohemians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Bohemians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Poles_Select_1	Poles	Villager (Female)	Select 1	Tak?		Yes?	[sound:Poles_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Poles_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Bengalis_Select_1	Bengalis	Villager (Female)	Select 1	হয় (Hā'i)	Hā'i	Yes	[sound:Bengalis_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Bengalis_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Dravidians_Select_1	Dravidians	Villager (Female)	Select 1	சரி (Sari)	Sari	Okay	[sound:Dravidians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Dravidians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Gurjaras_Select_1	Gurjaras	VillagerThere are a few mix-ups between female Villager actions and their spoken lines. (Female)	Select 1	Hā?		Yes?	[sound:Gurjaras_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Gurjaras_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Hindustanis_Select_1	Hindustanis	Villager (Female)	Select 1	हाँ? - ہاں؟ (Haṁ?)	Haṁ?	Yes?	[sound:Indians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Hindustanis_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Romans_Select_1	Romans	Villager (Female)	Select 1	Salvē		Hello	[sound:Romans_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Romans_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Armenians_Select_1	Armenians	Villager (Female)	Select 1	Այո, Տեր իմ Թագավոր (Ayo, Ter im T'agavor)	Ayo, Ter im T'agavor	Yes, my lord king	[sound:Armenians_Villager_Female_Select_1_AoE2.ogg]	"<img src=""Armenians_icon.png"">"
+Age of Empires II::00_Starting_Deck	Start_Georgians_Select_1	Georgians	Villager (Female)	Select 1	კეთილ არს (K'etil ars)	K'etil ars	Good	[sound:Georgians_Villager_Female_Select_2_AoE2.ogg]	"<img src=""Georgians_icon.png"">"
+Age of Empires II::Aztecs	Aztecs_Emblem_0000	Aztecs	Emblem	Overview	Aztecs		Civilization Emblem: Aztecs		"<img src=""Aztecs_icon.png"">"
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0789	Aztecs	Villager (Female)	Select 1	Oc?		Yes?	[sound:Aztecs_Villager_Female_Select_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0790	Aztecs	Villager (Male)	Select 1	Oc?		Yes?	[sound:Aztecs_Villager_Male_Select_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0791	Aztecs	Villager (Female)	Female Select 2	[Unused in-game voice line]		[AoE2 Aztecs Villager (Female) — Female Select 2]	[sound:Aztecs_Villager_Female_Select_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0792	Aztecs	Villager (Male)	Male Select 2	Che?		[AoE2 Aztecs Villager (Male) — Male Select 2]	[sound:Aztecs_Villager_Male_Select_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0793	Aztecs	Villager (Female)	Select 3	Bant' ney		[AoE2 Aztecs Villager (Female) — Select 3]	[sound:Aztecs_Villager_Female_Select_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0794	Aztecs	Villager (Male)	Select 3	Bant' ney		[AoE2 Aztecs Villager (Male) — Select 3]	[sound:Aztecs_Villager_Male_Select_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0795	Aztecs	Villager (Female)	Select 4	Comantsi		[AoE2 Aztecs Villager (Female) — Select 4]	[sound:Aztecs_Villager_Female_Select_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0796	Aztecs	Villager (Female)	Task 1	Cuh		I'm going(?)	[sound:Aztecs_Villager_Female_Task_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0797	Aztecs	Villager (Male)	Task 1	Cuh		I'm going(?)	[sound:Aztecs_Villager_Male_Task_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0798	Aztecs	Villager (Female)	Task 2	Oc		Yes	[sound:Aztecs_Villager_Female_Task_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0799	Aztecs	Villager (Male)	Task 2	Oc		Yes	[sound:Aztecs_Villager_Male_Task_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0800	Aztecs	Villager (Female)	Task 3	Ic com		Command / affirmative movement cue (Classical Nahuatl, untranslated on wiki)	[sound:Aztecs_Villager_Female_Task_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0801	Aztecs	Villager (Male)	Task 3	Ic com		Command / affirmative movement cue (Classical Nahuatl, untranslated on wiki)	[sound:Aztecs_Villager_Male_Task_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0802	Aztecs	Villager (Female)	Task 4	Bantéwon		Work / task acknowledgement cue (recorded AoE2 Nahuatl phrase)	[sound:Aztecs_Villager_Female_Task_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0803	Aztecs	Villager (Male)	Task 4	Bantéwon		Work / task acknowledgement cue (recorded AoE2 Nahuatl phrase)	[sound:Aztecs_Villager_Male_Task_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0804	Aztecs	Villager (Female)	Build	Ajtsaq		Bricklayer	[sound:Aztecs_Villager_Female_Build_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0805	Aztecs	Villager (Male)	Build	Ajtsaq		Bricklayer	[sound:Aztecs_Villager_Male_Build_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0806	Aztecs	Villager (Female)	Female Chop	Ajsi		Wood worker	[sound:Aztecs_Villager_Female_Chop_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0807	Aztecs	Villager (Male)	Male Chop	Aksay		Lumberjack	[sound:Aztecs_Villager_Male_Chop_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0808	Aztecs	Villager (Female)	Female Farm	Tsag genani		Farmer	[sound:Aztecs_Villager_Female_Farm_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0809	Aztecs	Villager (Male)	Male Farm	Tsag onan		Farmer	[sound:Aztecs_Villager_Male_Farm_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0810	Aztecs	Villager (Female)	Fish	Ajkix		Fisherman	[sound:Aztecs_Villager_Female_Fish_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0811	Aztecs	Villager (Male)	Fish	Ajkix		Fisherman	[sound:Aztecs_Villager_Male_Fish_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0812	Aztecs	Villager (Female)	Female Forage	Achium		Gatherer	[sound:Aztecs_Villager_Female_Forage_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0813	Aztecs	Villager (Male)	Male Forage	Asku		Gatherer	[sound:Aztecs_Villager_Male_Forage_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0814	Aztecs	Villager (Female)	Female Hunt	Achium		Hunter	[sound:Aztecs_Villager_Female_Hunt_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0815	Aztecs	Villager (Male)	Male Hunt	Asku		Hunter	[sound:Aztecs_Villager_Male_Hunt_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0816	Aztecs	Villager (Female)	Female Mine	Tsag genani		Miner	[sound:Aztecs_Villager_Female_Mine_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0817	Aztecs	Villager (Male)	Male Mine	Tsag onan		Miner	[sound:Aztecs_Villager_Male_Mine_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0818	Aztecs	Villager (Female)	Repair	Achuin tscha		Repairer	[sound:Aztecs_Villager_Female_Repair_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0819	Aztecs	Villager (Male)	Repair	Achuin tscha		Repairer	[sound:Aztecs_Villager_Male_Repair_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Female)_0820	Aztecs	Villager (Female)	Female Attack	[Unused in-game voice line]		[AoE2 Aztecs Villager (Female) — Female Attack]	[sound:Aztecs_Villager_Female_Attack_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Villager (Male)_0821	Aztecs	Villager (Male)	Male Attack	Zhunqey!		Attack! (not used)	[sound:Aztecs_Villager_Male_Attack_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0822	Aztecs	Military	Select 1	Oc?		Yes?	[sound:Aztecs_Soldier_Select_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0823	Aztecs	Military	Select 2	Bant' ney		Military selection cue (recorded AoE2 Nahuatl phrase)	[sound:Aztecs_Soldier_Select_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0824	Aztecs	Military	Select 3	Comantsi		[AoE2 Aztecs Military — Select 3]	[sound:Aztecs_Soldier_Select_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0825	Aztecs	Military	Move 1	Oc		Yes	[sound:Aztecs_Soldier_Move_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0826	Aztecs	Military	Move 2	Bantéwon		[AoE2 Aztecs Military — Move 2]	[sound:Aztecs_Soldier_Move_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0827	Aztecs	Military	Move 3	Cuh		I'm going(?)	[sound:Aztecs_Soldier_Move_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0828	Aztecs	Military	Attack 1	Zhunqey!		Attack!	[sound:Aztecs_Soldier_Attack_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Military_0829	Aztecs	Military	Attack 2	Zebiok!		Attack!	[sound:Aztecs_Soldier_Attack_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0830	Aztecs	Monk	Select 1	Ochelokei		[AoE2 Aztecs Monk — Select 1]	[sound:Aztecs_Monk_Select_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0831	Aztecs	Monk	Select 2	Necchio		[AoE2 Aztecs Monk — Select 2]	[sound:Aztecs_Monk_Select_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0832	Aztecs	Monk	Select 3	Bintchang		[AoE2 Aztecs Monk — Select 3]	[sound:Aztecs_Monk_Select_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0833	Aztecs	Monk	Select 4	Comantsa		[AoE2 Aztecs Monk — Select 4]	[sound:Aztecs_Monk_Select_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0834	Aztecs	Monk	Move 1	Cuh		I'm going(?)	[sound:Aztecs_Monk_Move_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0835	Aztecs	Monk	Move 2	Oc		Yes	[sound:Aztecs_Monk_Move_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0836	Aztecs	Monk	Move 3	Ic com		[AoE2 Aztecs Monk — Move 3]	[sound:Aztecs_Monk_Move_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_Monk_0837	Aztecs	Monk	Move 4	Bantéwon		[AoE2 Aztecs Monk — Move 4]	[sound:Aztecs_Monk_Move_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0838	Aztecs	King	Select 1	Oc?		Yes?	[sound:Aztecs_King_Select_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0839	Aztecs	King	Select 2	Necchio		[AoE2 Aztecs King — Select 2]	[sound:Aztecs_King_Select_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0840	Aztecs	King	Select 3	Bintchang		[AoE2 Aztecs King — Select 3]	[sound:Aztecs_King_Select_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0841	Aztecs	King	Select 4	Comantsa		[AoE2 Aztecs King — Select 4]	[sound:Aztecs_King_Select_4_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0842	Aztecs	King	Move 1	[Unused in-game voice line]		[AoE2 Aztecs King — Move 1]	[sound:Aztecs_King_Move_1_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0843	Aztecs	King	Move 2	[Unused in-game voice line]		[AoE2 Aztecs King — Move 2]	[sound:Aztecs_King_Move_2_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0844	Aztecs	King	Move 3	Ic com		[AoE2 Aztecs King — Move 3]	[sound:Aztecs_King_Move_3_AoE2.ogg]	
+Age of Empires II::Aztecs	Aztecs_King_0845	Aztecs	King	Move 4	Oc		Yes	[sound:Aztecs_King_Move_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Emblem_0000	Romans	Emblem	Overview	Romans		Civilization Emblem: Romans		"<img src=""Romans_icon.png"">"
+Age of Empires II::Romans	Romans_Villager (Female)_2470	Romans	Villager (Female)	Select 1	Salvē		Hello	[sound:Romans_Villager_Female_Select_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2471	Romans	Villager (Male)	Select 1	Salvē		Hello	[sound:Romans_Villager_Male_Select_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2472	Romans	Villager (Female)	Select 2	Heus		Hey	[sound:Romans_Villager_Female_Select_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2473	Romans	Villager (Male)	Select 2	Heus		Hey	[sound:Romans_Villager_Male_Select_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2474	Romans	Villager (Female)	Select 3	Prōmptus		Ready	[sound:Romans_Villager_Female_Select_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2475	Romans	Villager (Male)	Select 3	Prōmptus		Ready	[sound:Romans_Villager_Male_Select_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2476	Romans	Villager (Female)	Select 4	Imperā?		Order?	[sound:Romans_Villager_Female_Select_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2477	Romans	Villager (Male)	Select 4	Imperā?		Order?	[sound:Romans_Villager_Male_Select_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2478	Romans	Villager (Female)	Task 1	Rēctē		Right	[sound:Romans_Villager_Female_Task_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2479	Romans	Villager (Male)	Task 1	Rēctē		Right	[sound:Romans_Villager_Male_Task_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2480	Romans	Villager (Female)	Task 2	Salve		Well (In the sense of I understood)	[sound:Romans_Villager_Female_Task_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2481	Romans	Villager (Male)	Task 2	Salve		Well (In the sense of I understood)	[sound:Romans_Villager_Male_Task_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2482	Romans	Villager (Female)	Task 3	Eō		I go	[sound:Romans_Villager_Female_Task_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2483	Romans	Villager (Male)	Task 3	Eō		I go	[sound:Romans_Villager_Male_Task_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2484	Romans	Villager (Female)	Task 4	Cōnfestim faciam		I will do immediately	[sound:Romans_Villager_Female_Task_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2485	Romans	Villager (Male)	Task 4	Cōnfestim faciam		I will do immediately	[sound:Romans_Villager_Male_Task_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2486	Romans	Villager (Female)	Build	Aedificō		I build	[sound:Romans_Villager_Female_Build_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2487	Romans	Villager (Male)	Build	Aedificō		I build	[sound:Romans_Villager_Male_Build_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2488	Romans	Villager (Female)	Chop	Lignor		I cut wood	[sound:Romans_Villager_Female_Chop_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2489	Romans	Villager (Male)	Chop	Lignor		I cut wood	[sound:Romans_Villager_Male_Chop_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2490	Romans	Villager (Female)	Farm	Colligō		I gather	[sound:Romans_Villager_Female_Farm_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2491	Romans	Villager (Male)	Farm	Colligō		I gather	[sound:Romans_Villager_Male_Farm_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2492	Romans	Villager (Female)	Fish	Piscor		I fish	[sound:Romans_Villager_Female_Fish_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2493	Romans	Villager (Male)	Fish	Piscor		I fish	[sound:Romans_Villager_Male_Fish_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2494	Romans	Villager (Female)	Forage	Colligō		I gather	[sound:Romans_Villager_Female_Forage_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2495	Romans	Villager (Male)	Forage	Colligō		I gather	[sound:Romans_Villager_Male_Forage_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2496	Romans	Villager (Female)	Hunt	Vēnor		I hunt	[sound:Romans_Villager_Female_Hunt_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2497	Romans	Villager (Male)	Hunt	Vēnor		I hunt	[sound:Romans_Villager_Male_Hunt_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2498	Romans	Villager (Female)	Mine	Fodiō		I dig	[sound:Romans_Villager_Female_Mine_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2499	Romans	Villager (Male)	Mine	Fodiō		I dig	[sound:Romans_Villager_Male_Mine_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Female)_2500	Romans	Villager (Female)	Repair	Reficiō		I repair	[sound:Romans_Villager_Female_Repair_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Villager (Male)_2501	Romans	Villager (Male)	Repair	Reficiō		I repair	[sound:Romans_Villager_Male_Repair_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2502	Romans	Military	Select 1	Salvē		Hello	[sound:Romans_Soldier_Select_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2503	Romans	Military	Select 2	Tibi serviō		I serve you	[sound:Romans_Soldier_Select_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2504	Romans	Military	Select 3	Imperā?		Order?	[sound:Romans_Soldier_Select_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2505	Romans	Military	Move 1	Rēctē		Right	[sound:Romans_Soldier_Move_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2506	Romans	Military	Move 2	Eō		I go	[sound:Romans_Soldier_Move_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2507	Romans	Military	Move 3	Pāreō		I obey	[sound:Romans_Soldier_Move_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2508	Romans	Military	Attack 1	Pugnēmus!		Let's attack!	[sound:Romans_Soldier_Attack_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2509	Romans	Military	Attack 2	Ad pugnam!		To battle!	[sound:Romans_Soldier_Attack_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Military_2510	Romans	Military	Attack 3	Ad arma!		To arms!	[sound:Romans_Soldier_Attack_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2511	Romans	Monk	Select 1	Salvē		Hello	[sound:Romans_Monk_Select_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2512	Romans	Monk	Select 2	Imperā?		Order?	[sound:Romans_Monk_Select_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2513	Romans	Monk	Select 3	Tibi serviō		I serve you	[sound:Romans_Monk_Select_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2514	Romans	Monk	Select 4	In nōmine Deī		In the name of the God	[sound:Romans_Monk_Select_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2515	Romans	Monk	Move 1	Eō		I go	[sound:Romans_Monk_Move_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2516	Romans	Monk	Move 2	Rēctē		Right	[sound:Romans_Monk_Move_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2517	Romans	Monk	Move 3	Salve		Well	[sound:Romans_Monk_Move_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_Monk_2518	Romans	Monk	Move 4	Cōnfestim faciam		I will do immediately	[sound:Romans_Monk_Move_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2519	Romans	King	Select 1	Ecce		Here (I am)	[sound:Romans_King_Select_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2520	Romans	King	Select 2	Quid vīs?		What do you want?	[sound:Romans_King_Select_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2521	Romans	King	Select 3	Cūr mē interpellās?		Why are you interrupting me?	[sound:Romans_King_Select_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2522	Romans	King	Select 4	Adsīs		You would stand by	[sound:Romans_King_Select_4_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2523	Romans	King	Move 1	Faciam quod rogās		I will do what you require	[sound:Romans_King_Move_1_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2524	Romans	King	Move 2	Mē grātiā		By my grace	[sound:Romans_King_Move_2_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2525	Romans	King	Move 3	Ut rogāstī		As you required	[sound:Romans_King_Move_3_AoE2.ogg]	
+Age of Empires II::Romans	Romans_King_2526	Romans	King	Move 4	Faciam		I will do	[sound:Romans_King_Move_4_AoE2.ogg]	
