@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+audios/
+aoe2_dialogues.json
+*.apkg
+!output/AoE2_DE_Starting_Deck_45_Civs.apkg

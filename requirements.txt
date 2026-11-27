@@ -1,0 +1,4 @@
+# Optional: only required if re-scraping the Fandom MediaWiki API via extract.py / quickexport.py.
+# Packaging existing JSON/media with build_aoe2_apkg.py and sync_lingq_csv_to_anki.py uses stdlib only.
+requests>=2.31.0
+beautifulsoup4>=4.12.0
