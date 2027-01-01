@@ -6,6 +6,10 @@
 
 `aoe2-anki-deck` is a zero-dependency Python toolkit that scrapes *Age of Empires II* civilization dialogue and audio from Fandom MediaWiki, patches Classical Nahuatl and Latin cues, syncs LingQ CSVs, and compiles ready-to-import Anki `.apkg` decks.
 
+## Download
+
+📦 **[Download the ready-to-import `.apkg` deck from the latest release](https://github.com/HipolitoB/aoe2-anki-deck/releases/latest)** — then open it in Anki via *File → Import*. Includes the starting deck and the complete 45-civilization deck (~56 MB, with audio).
+
 ## Features
 
 - **MediaWiki Dialogue & Audio Scraper:** Extracts civilization voice lines and audio files cleanly.
