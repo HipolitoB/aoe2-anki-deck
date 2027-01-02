@@ -16,7 +16,27 @@
 - **Zero-Dependency `.apkg` Builder (`apkg_builder.py`):** Packages SQLite and media directly into valid Anki decks using only the Python standard library.
 - **LingQ Sync Utility (`sync_lingq_csv_to_anki.py`):** Maps exported LingQ vocabulary into spaced-repetition flashcards.
 
+## Card Preview
+
+![AoE2 Anki Card Preview](assets/card-preview.svg)
+
 ## How to Use
+
+### Build Decks from Extracted Data
+
+```bash
+# Scrape civilization dialogues and audio from Fandom MediaWiki
+python extract.py
+
+# Compile .apkg decks and cleaned TSV into output/
+python build_aoe2_apkg.py
+```
+
+### Sync LingQ CSV to Anki TSV
+
+```bash
+python sync_lingq_csv_to_anki.py --input lingq_export.csv --output output/lingq_deck.tsv --lang-tag chinese --min-status 4
+```
 
 ### Run Smoke Tests
 
